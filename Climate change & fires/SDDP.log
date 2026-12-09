@@ -5758,3 +5758,1426 @@ simulation ci  :  1.372337e+03 ± 3.401466e+02
 numeric issues : 0
 -------------------------------------------------------------------
 
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 175
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   6.456649e+02  1.960046e+03  9.203000e+00       186   1
+        29   1.266718e+03  1.448064e+03  1.432000e+01      3394   1
+        45   9.546197e+03  1.440637e+03  1.939900e+01      7130   1
+        63   5.487992e+03  1.432106e+03  2.453600e+01     10466   1
+        86   2.407321e+03  1.431833e+03  2.956500e+01     13852   1
+       107   3.279098e+03  1.431232e+03  3.483000e+01     17016   1
+       136   6.642567e+03  1.430545e+03  4.018000e+01     20718   1
+       140   2.173433e+03  1.430426e+03  4.135100e+01     21514   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 4.135100e+01
+total solves   : 21514
+best bound     :  1.430426e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [1e+03, 1e+03]
+  rhs range        [5e-01, 3e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   1.656994e+02  1.542462e+03  2.399993e-02         4   1
+        14   2.328202e+03  1.280879e+03  1.184000e+00       194   1
+        21   2.007417e+03  1.272431e+03  2.297000e+00       328   1
+        31   1.430387e+03  1.265818e+03  3.341000e+00       470   1
+        37   3.027229e+03  1.260359e+03  4.446000e+00       610   1
+        43   6.755562e+03  1.258002e+03  5.764000e+00       778   1
+        48   3.959069e+03  1.256334e+03  6.916000e+00       910   1
+        54   2.659085e+03  1.255066e+03  8.264000e+00      1042   1
+        61   1.593897e+03  1.253911e+03  9.400000e+00      1156   1
+        92   4.197687e+03  1.252262e+03  1.467400e+01      1790   1
+       124   1.756471e+03  1.252128e+03  1.977400e+01      2374   1
+       140   9.513797e+02  1.251536e+03  2.167900e+01      2618   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.167900e+01
+total solves   : 2618
+best bound     :  1.251536e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [1e+03, 1e+03]
+  rhs range        [5e-01, 3e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   6.111614e+02  1.556930e+03  7.831000e+00        22   1
+         8   2.155262e+03  1.319915e+03  8.880000e+00       198   1
+        15   4.215923e+03  1.268440e+03  9.941000e+00       374   1
+        51   1.670000e+02  1.253616e+03  1.495800e+01      1068   1
+        80   2.472970e+03  1.252211e+03  2.007100e+01      1682   1
+       106   6.166375e+02  1.252211e+03  2.350300e+01      2114   1
+-------------------------------------------------------------------
+status         : bound_stalling
+total time (s) : 2.350300e+01
+total solves   : 2114
+best bound     :  1.252211e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [1e+03, 1e+03]
+  rhs range        [5e-01, 3e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   3.614753e+02  1.558700e+03  6.200004e-02        12   1
+        15   1.019816e+03  1.304151e+03  1.191000e+00       254   1
+        20   7.309334e+03  1.276669e+03  2.571000e+00       448   1
+        26   9.578497e+02  1.273200e+03  3.607000e+00       574   1
+        32   4.688974e+03  1.268075e+03  4.665000e+00       716   1
+        38   1.439503e+03  1.266777e+03  5.772000e+00       842   1
+        45   3.968619e+03  1.266704e+03  6.987000e+00       992   1
+        57   3.795714e+03  1.265875e+03  8.252000e+00      1172   1
+        66   3.167500e+02  1.265737e+03  9.264000e+00      1302   1
+        98   7.683790e+03  1.265055e+03  1.487400e+01      2030   1
+       128   4.031432e+03  1.262912e+03  1.988700e+01      2682   1
+       140   4.565000e+02  1.262623e+03  2.175100e+01      2928   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.175100e+01
+total solves   : 2928
+best bound     :  1.262623e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 175
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [5e-04, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   2.125454e+03  1.850826e+03  9.770000e-01       726   1
+        10   8.418917e+02  1.520683e+03  2.130000e+00      1774   1
+        14   5.400328e+03  1.507844e+03  3.192000e+00      2714   1
+        18   1.671664e+03  1.490996e+03  4.295000e+00      3736   1
+        24   5.871338e+03  1.490378e+03  5.937000e+00      5176   1
+        30   1.156756e+04  1.489776e+03  8.398000e+00      7274   1
+        37   4.863457e+03  1.489776e+03  9.657000e+00      8304   1
+        63   3.485921e+03  1.489257e+03  1.483100e+01     12482   1
+        82   3.315157e+03  1.489156e+03  1.986700e+01     16540   1
+       105   2.893514e+03  1.489111e+03  2.498700e+01     20468   1
+       134   4.734940e+03  1.489022e+03  3.049700e+01     24770   1
+       140   4.715000e+02  1.489003e+03  3.225600e+01     26012   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 3.225600e+01
+total solves   : 26012
+best bound     :  1.489003e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 175
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   4.104233e+02  1.954180e+03  1.343100e+01       106   1
+        20   3.504099e+03  1.451871e+03  1.867500e+01      2638   1
+        33   3.018883e+03  1.435715e+03  2.389000e+01      5312   1
+        44   1.023444e+04  1.433426e+03  2.948000e+01      8584   1
+        59   4.507058e+03  1.433136e+03  3.464300e+01     11272   1
+        78   3.505511e+03  1.431636e+03  4.000000e+01     13988   1
+        96   8.332141e+03  1.431418e+03  4.577300e+01     17068   1
+       107   1.383289e+03  1.431051e+03  5.079600e+01     19650   1
+       122   1.393667e+04  1.430271e+03  5.846000e+01     23496   1
+       134   4.528862e+03  1.430271e+03  6.461200e+01     25180   1
+       140   5.787500e+02  1.430272e+03  6.871000e+01     26106   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 6.871000e+01
+total solves   : 26106
+best bound     :  1.430272e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [1e+03, 1e+03]
+  rhs range        [5e-01, 3e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   1.429659e+03  1.561693e+03  6.090000e-01        56   1
+         6   3.155043e+02  1.309273e+03  1.755000e+00       134   1
+        12   2.034976e+03  1.279040e+03  3.153000e+00       226   1
+        17   2.793687e+03  1.270370e+03  5.123000e+00       312   1
+        19   3.466728e+03  1.269014e+03  6.289000e+00       372   1
+        23   2.978400e+03  1.264339e+03  7.870000e+00       446   1
+        36   3.171067e+03  1.254823e+03  1.343000e+01       736   1
+        54   2.649821e+03  1.253476e+03  1.932200e+01       978   1
+        62   2.107643e+03  1.253089e+03  2.441600e+01      1154   1
+        76   7.593329e+02  1.252802e+03  2.962300e+01      1372   1
+        93   4.705470e+03  1.252751e+03  3.474100e+01      1638   1
+       102   5.189230e+03  1.252305e+03  4.034900e+01      1848   1
+       115   2.822897e+03  1.252212e+03  4.536500e+01      2082   1
+       129   2.424907e+03  1.252187e+03  5.070700e+01      2272   1
+       140   5.212222e+03  1.251888e+03  5.683700e+01      2500   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 5.683700e+01
+total solves   : 2500
+best bound     :  1.251888e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 175
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [5e-04, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   5.927423e+02  1.862824e+03  5.339999e-01       166   1
+         8   6.372656e+02  1.586410e+03  1.550000e+00       708   1
+        13   2.449018e+03  1.525321e+03  3.126000e+00      1478   1
+        17   7.498246e+02  1.513461e+03  4.126000e+00      1978   1
+        21   2.108388e+03  1.497494e+03  5.156000e+00      2480   1
+        26   5.975000e+01  1.494999e+03  6.171000e+00      3072   1
+        31   4.710440e+03  1.492489e+03  7.993000e+00      4052   1
+        42   3.788495e+03  1.491085e+03  1.321700e+01      6398   1
+        59   1.695000e+02  1.490048e+03  1.821700e+01      8850   1
+        75   5.009856e+03  1.489867e+03  2.376600e+01     11508   1
+        88   3.042500e+02  1.489867e+03  2.887600e+01     13968   1
+       105   6.505440e+03  1.489499e+03  3.420000e+01     16762   1
+       121   5.323447e+03  1.489298e+03  3.962000e+01     19348   1
+       137   2.413220e+03  1.489121e+03  4.503800e+01     21572   1
+       140   5.056756e+03  1.489121e+03  4.678400e+01     22402   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 4.678400e+01
+total solves   : 22402
+best bound     :  1.489121e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 102
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   4.264759e+02  1.955767e+03  8.718000e+00        58   1
+         5   1.245000e+02  1.515806e+03  9.726000e+00       306   1
+        32   4.645157e+03  1.287124e+03  1.546100e+01      2552   1
+        57   2.701939e+03  1.283158e+03  2.052300e+01      4214   1
+        78   1.785882e+03  1.280585e+03  2.554900e+01      5948   1
+        96   2.562054e+03  1.277381e+03  3.092900e+01      7780   1
+       120   1.495000e+02  1.275359e+03  3.594900e+01      9416   1
+       131   7.791674e+03  1.273825e+03  4.199800e+01     11722   1
+       140   1.068584e+03  1.273699e+03  4.356000e+01     12160   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 4.356000e+01
+total solves   : 12160
+best bound     :  1.273699e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [1e+03, 1e+03]
+  rhs range        [5e-01, 4e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   8.098786e+02  1.556243e+03  1.490002e-01        28   1
+        12   1.883919e+03  1.343916e+03  1.290000e+00       184   1
+        19   7.316642e+02  1.334718e+03  2.383000e+00       326   1
+        24   1.315857e+03  1.333228e+03  3.406000e+00       416   1
+        29   1.120812e+03  1.333228e+03  4.498000e+00       500   1
+        34   4.546206e+03  1.332433e+03  5.872000e+00       636   1
+        40   4.241529e+03  1.327332e+03  7.556000e+00       782   1
+        46   4.261805e+03  1.327076e+03  8.801000e+00       910   1
+        74   3.017658e+03  1.324241e+03  1.399300e+01      1416   1
+       100   6.806933e+03  1.320050e+03  1.932600e+01      1926   1
+       120   1.875600e+02  1.320050e+03  2.143800e+01      2152   1
+-------------------------------------------------------------------
+status         : bound_stalling
+total time (s) : 2.143800e+01
+total solves   : 2152
+best bound     :  1.320050e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [1e+03, 1e+03]
+  rhs range        [5e-01, 4e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   6.716026e+02  1.556243e+03  1.470001e-01        22   1
+         8   2.142310e+03  1.344059e+03  1.202000e+00       174   1
+        14   9.300927e+02  1.343189e+03  2.267000e+00       322   1
+        21   3.469956e+03  1.339823e+03  3.397000e+00       454   1
+        26   1.125642e+03  1.339526e+03  4.596000e+00       568   1
+        33   4.387254e+03  1.339437e+03  6.063000e+00       718   1
+        40   2.040147e+03  1.339352e+03  7.303000e+00       850   1
+        46   5.378754e+02  1.339054e+03  8.457000e+00       956   1
+        51   4.952389e+03  1.338852e+03  9.679000e+00      1066   1
+        80   4.678703e+03  1.338226e+03  1.492600e+01      1636   1
+       103   9.300380e+02  1.338108e+03  1.997700e+01      2122   1
+       137   2.833765e+03  1.337154e+03  2.525800e+01      2654   1
+       140   1.713965e+03  1.337154e+03  2.562200e+01      2694   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.562200e+01
+total solves   : 2694
+best bound     :  1.337154e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 6e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   2.828772e+03  1.654415e+03  5.319998e-01        82   1
+        13   4.335289e+03  1.399257e+03  2.016000e+00       266   1
+        21   7.316548e+02  1.392440e+03  3.141000e+00       368   1
+        27   2.419806e+03  1.391452e+03  4.827000e+00       468   1
+        29   2.973420e+03  1.390854e+03  6.333000e+00       526   1
+        33   4.702149e+03  1.390582e+03  7.844000e+00       610   1
+        35   3.182338e+03  1.390565e+03  9.013000e+00       674   1
+        64   6.472529e+03  1.388853e+03  1.410700e+01      1148   1
+        95   2.766305e+03  1.387515e+03  1.953000e+01      1666   1
+       119   1.360054e+03  1.387515e+03  2.459900e+01      2142   1
+       122   3.799196e+03  1.387515e+03  2.521200e+01      2208   1
+-------------------------------------------------------------------
+status         : bound_stalling
+total time (s) : 2.521200e+01
+total solves   : 2208
+best bound     :  1.387515e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 9e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   2.759369e+02  1.756081e+03  5.900002e-02         8   1
+         6   1.097680e+03  1.473588e+03  1.241000e+00       184   1
+        16   9.725000e+01  1.447360e+03  2.241000e+00       312   1
+        23   1.838245e+03  1.445188e+03  3.416000e+00       454   1
+        29   8.375760e+03  1.444020e+03  4.897000e+00       608   1
+        39   1.617565e+03  1.441261e+03  5.986000e+00       730   1
+        41   2.223676e+03  1.441199e+03  7.319000e+00       840   1
+        45   6.905994e+03  1.441133e+03  8.364000e+00       944   1
+        52   2.446428e+03  1.440171e+03  9.508000e+00      1036   1
+        73   6.387500e+02  1.439318e+03  1.460700e+01      1438   1
+        91   1.515262e+03  1.438207e+03  2.016600e+01      1848   1
+       104   3.419381e+03  1.436137e+03  2.541200e+01      2188   1
+       131   7.036985e+03  1.436029e+03  3.092300e+01      2670   1
+       140   5.346964e+03  1.435989e+03  3.358900e+01      2858   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 3.358900e+01
+total solves   : 2858
+best bound     :  1.435989e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 102
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   1.935422e+03  1.961700e+03  1.015900e+01       422   1
+        26   2.298565e+03  1.287073e+03  1.532300e+01      2300   1
+        53   6.114493e+03  1.280563e+03  2.050000e+01      4534   1
+        72   1.276299e+03  1.277606e+03  2.556900e+01      6500   1
+        92   1.135955e+04  1.275827e+03  3.202800e+01      8992   1
+       113   3.459434e+03  1.274217e+03  3.731400e+01     10954   1
+       132   1.607628e+03  1.272856e+03  4.250100e+01     12972   1
+       140   7.472056e+02  1.272731e+03  4.422900e+01     13500   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 4.422900e+01
+total solves   : 13500
+best bound     :  1.272731e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [1e+03, 1e+03]
+  rhs range        [5e-01, 3e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   5.950899e+02  1.560903e+03  1.830001e-01        22   1
+        10   1.119571e+03  1.271348e+03  1.229000e+00       198   1
+        18   4.241062e+02  1.246041e+03  2.288000e+00       330   1
+        27   1.991506e+03  1.240900e+03  3.497000e+00       482   1
+        35   5.054125e+03  1.238895e+03  4.898000e+00       652   1
+        42   4.901497e+03  1.236236e+03  6.167000e+00       792   1
+        52   1.798172e+03  1.231807e+03  7.380000e+00       930   1
+        64   1.343138e+03  1.230740e+03  8.599000e+00      1076   1
+        68   1.620000e+02  1.230041e+03  9.609000e+00      1188   1
+        91   4.823156e+03  1.228266e+03  1.490700e+01      1740   1
+       118   9.977988e+02  1.226522e+03  1.994900e+01      2288   1
+       140   1.595000e+02  1.226415e+03  2.338300e+01      2660   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.338300e+01
+total solves   : 2660
+best bound     :  1.226415e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [1e+03, 1e+03]
+  rhs range        [5e-01, 4e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   2.611194e+02  1.562552e+03  5.100012e-02         8   1
+        14   3.017500e+02  1.292235e+03  1.100000e+00       170   1
+        19   3.422574e+03  1.268088e+03  2.360000e+00       330   1
+        27   3.623731e+03  1.261763e+03  3.392000e+00       460   1
+        36   3.364924e+03  1.257991e+03  4.607000e+00       604   1
+        43   8.013706e+02  1.257548e+03  5.766000e+00       740   1
+        47   4.848452e+03  1.257548e+03  6.832000e+00       856   1
+        51   2.010413e+03  1.255572e+03  7.907000e+00       974   1
+        60   2.512463e+03  1.254781e+03  9.139000e+00      1114   1
+        94   3.279182e+03  1.254183e+03  1.439200e+01      1714   1
+       122   2.207271e+03  1.253389e+03  1.942100e+01      2254   1
+       140   6.225000e+01  1.253389e+03  2.254100e+01      2602   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.254100e+01
+total solves   : 2602
+best bound     :  1.253389e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 6e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   5.194041e+02  1.658531e+03  1.020000e-01        18   1
+        12   1.820000e+02  1.331195e+03  1.105000e+00       200   1
+        20   2.119970e+03  1.315484e+03  2.229000e+00       346   1
+        25   4.009674e+03  1.309857e+03  3.497000e+00       488   1
+        30   8.311310e+02  1.308385e+03  4.526000e+00       572   1
+        36   5.487653e+03  1.308104e+03  6.106000e+00       754   1
+        39   4.532007e+03  1.307338e+03  7.120000e+00       872   1
+        43   4.149608e+03  1.306281e+03  8.260000e+00       990   1
+        53   3.559715e+03  1.305898e+03  9.323000e+00      1128   1
+        77   8.695594e+03  1.305630e+03  1.470700e+01      1692   1
+       108   3.351616e+03  1.304553e+03  1.982400e+01      2218   1
+       135   6.225000e+01  1.304308e+03  2.483300e+01      2694   1
+       140   1.673802e+03  1.304298e+03  2.581200e+01      2794   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.581200e+01
+total solves   : 2794
+best bound     :  1.304298e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 9e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   5.916865e+02  1.747449e+03  1.229999e-01        20   1
+        10   2.063623e+03  1.370944e+03  1.487000e+00       208   1
+        19   1.065388e+03  1.362442e+03  2.621000e+00       340   1
+        28   1.051905e+03  1.358533e+03  3.703000e+00       466   1
+        32   4.924526e+03  1.358281e+03  5.200000e+00       608   1
+        41   1.645000e+02  1.356834e+03  6.207000e+00       720   1
+        48   1.722494e+03  1.356201e+03  7.247000e+00       838   1
+        54   2.892500e+02  1.356201e+03  8.291000e+00       944   1
+        60   1.944296e+03  1.356201e+03  9.651000e+00      1068   1
+        87   1.362209e+03  1.355136e+03  1.477500e+01      1626   1
+       108   1.235026e+03  1.354740e+03  1.979400e+01      2160   1
+       131   6.145352e+03  1.353944e+03  2.517200e+01      2744   1
+       140   8.260760e+02  1.353843e+03  2.816800e+01      2970   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.816800e+01
+total solves   : 2970
+best bound     :  1.353843e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   7.595889e+02  1.857672e+03  2.200000e-01        24   1
+         5   3.758071e+03  1.541137e+03  1.243000e+00       146   1
+        12   8.877362e+02  1.448213e+03  2.248000e+00       246   1
+        19   2.992500e+02  1.445394e+03  3.249000e+00       358   1
+        26   2.784284e+03  1.443998e+03  4.619000e+00       488   1
+        31   6.294885e+03  1.443792e+03  6.188000e+00       618   1
+        38   1.123574e+03  1.442262e+03  7.440000e+00       720   1
+        48   5.873333e+03  1.441913e+03  8.910000e+00       860   1
+        53   5.084511e+03  1.441421e+03  9.989000e+00       960   1
+        78   1.997357e+03  1.439824e+03  1.499700e+01      1452   1
+       100   2.647040e+02  1.438574e+03  2.001700e+01      1870   1
+       125   2.308108e+03  1.438410e+03  2.529100e+01      2324   1
+       140   1.009978e+03  1.438410e+03  2.950700e+01      2632   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.950700e+01
+total solves   : 2632
+best bound     :  1.438410e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 102
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   1.709948e+03  1.857268e+03  6.210001e-01       342   1
+         5   3.567951e+03  1.328697e+03  2.065000e+00      1046   1
+        11   1.456832e+03  1.307376e+03  3.563000e+00      1322   1
+        15   2.934303e+02  1.301980e+03  4.614000e+00      1618   1
+        22   2.413101e+03  1.289768e+03  5.947000e+00      1988   1
+        25   6.436657e+03  1.287871e+03  7.780000e+00      2730   1
+        29   3.215222e+03  1.280409e+03  8.813000e+00      3102   1
+        33   2.521969e+03  1.278291e+03  9.828000e+00      3506   1
+        47   4.380339e+03  1.277147e+03  1.486100e+01      5350   1
+        65   9.137396e+02  1.274067e+03  1.991100e+01      7070   1
+        93   3.278342e+03  1.272688e+03  2.492400e+01      9006   1
+       114   2.048689e+03  1.272179e+03  3.021300e+01     10864   1
+       137   1.478028e+03  1.271431e+03  3.524600e+01     12310   1
+       140   1.776681e+03  1.271439e+03  3.575100e+01     12488   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 3.575100e+01
+total solves   : 12488
+best bound     :  1.271439e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [1e+03, 1e+03]
+  rhs range        [5e-01, 3e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   3.565395e+02  1.559483e+03  6.200004e-02        12   1
+         6   7.979677e+02  1.310098e+03  1.086000e+00       190   1
+        10   2.120456e+03  1.272844e+03  2.228000e+00       296   1
+        19   4.076613e+02  1.253564e+03  3.331000e+00       412   1
+        25   8.299986e+02  1.250829e+03  4.459000e+00       520   1
+        29   1.832881e+03  1.250734e+03  5.771000e+00       626   1
+        34   1.420291e+03  1.248755e+03  7.018000e+00       736   1
+        42   2.778729e+03  1.245496e+03  8.092000e+00       844   1
+        45   3.767693e+03  1.245297e+03  9.703000e+00       964   1
+        73   2.206966e+03  1.243015e+03  1.483000e+01      1396   1
+        98   1.670000e+02  1.241809e+03  1.985200e+01      1802   1
+       131   2.892500e+02  1.241144e+03  2.489200e+01      2332   1
+       140   2.878912e+03  1.241144e+03  2.666000e+01      2494   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.666000e+01
+total solves   : 2494
+best bound     :  1.241144e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 4e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   3.088294e+02  1.646654e+03  5.399990e-02        10   1
+        13   1.410679e+03  1.332236e+03  1.213000e+00       178   1
+        20   2.793169e+03  1.322579e+03  2.244000e+00       304   1
+        30   4.465000e+02  1.312680e+03  3.328000e+00       434   1
+        36   3.645798e+03  1.308715e+03  4.407000e+00       568   1
+        41   2.370466e+03  1.306620e+03  5.534000e+00       684   1
+        48   3.776713e+03  1.302087e+03  6.566000e+00       804   1
+        53   1.044089e+03  1.301545e+03  7.659000e+00       928   1
+        58   2.930049e+03  1.301545e+03  8.710000e+00      1036   1
+        67   5.712500e+02  1.301545e+03  9.731000e+00      1150   1
+        96   8.946357e+03  1.300345e+03  1.507400e+01      1700   1
+       125   2.343090e+03  1.299139e+03  2.010400e+01      2232   1
+       140   2.214083e+03  1.298802e+03  2.475500e+01      2690   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.475500e+01
+total solves   : 2690
+best bound     :  1.298802e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 6e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   4.042496e+02  1.657715e+03  6.900001e-02        14   1
+         8   3.673052e+03  1.337667e+03  1.528000e+00       220   1
+        17   9.063513e+02  1.328499e+03  2.600000e+00       350   1
+        26   2.735507e+03  1.322883e+03  3.780000e+00       484   1
+        32   4.151819e+03  1.322579e+03  5.222000e+00       642   1
+        39   4.862310e+03  1.322315e+03  6.531000e+00       788   1
+        45   1.271947e+03  1.321324e+03  7.677000e+00       914   1
+        50   5.735526e+03  1.321298e+03  8.765000e+00      1036   1
+        56   3.107617e+03  1.321298e+03  9.846000e+00      1140   1
+        85   2.766936e+03  1.320469e+03  1.494300e+01      1726   1
+       111   4.290000e+02  1.318818e+03  2.001000e+01      2260   1
+       140   4.178323e+03  1.318085e+03  2.461500e+01      2786   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.461500e+01
+total solves   : 2786
+best bound     :  1.318085e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [6e+03, 6e+03]
+  rhs range        [5e-01, 9e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   1.656994e+02  5.773625e+03  2.500010e-02         4   1
+        11   3.712500e+02  2.913773e+03  1.094000e+00       168   1
+        15   6.582069e+03  1.973775e+03  2.149000e+00       274   1
+        27   1.929735e+03  1.965881e+03  3.504000e+00       404   1
+        30   1.452522e+04  1.781153e+03  5.034000e+00       530   1
+        35   3.930406e+03  1.776608e+03  6.206000e+00       626   1
+        39   2.642500e+02  1.769822e+03  7.227000e+00       708   1
+        46   1.505342e+02  1.723455e+03  8.228000e+00       800   1
+        65   5.880489e+03  1.712794e+03  1.340200e+01      1180   1
+        77   7.759480e+03  1.704280e+03  1.874600e+01      1510   1
+        96   5.350840e+02  1.698158e+03  2.384000e+01      1860   1
+       116   4.279377e+03  1.698241e+03  2.950500e+01      2252   1
+       136   9.500001e+03  1.696047e+03  3.519400e+01      2640   1
+       140   5.528123e+02  1.695825e+03  3.602500e+01      2704   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 3.602500e+01
+total solves   : 2704
+best bound     :  1.695825e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [4e-03, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [6e+03, 6e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   2.171152e+02  6.054294e+03  3.500009e-02         6   1
+        12   1.858877e+03  2.796959e+03  1.068000e+00       154   1
+        17   4.191082e+03  2.526419e+03  2.260000e+00       278   1
+        23   1.510313e+03  2.318605e+03  3.276000e+00       364   1
+        25   6.561619e+03  2.190675e+03  4.627000e+00       482   1
+        35   1.394939e+04  2.148091e+03  6.344000e+00       632   1
+        43   1.101627e+03  2.115382e+03  7.386000e+00       740   1
+        50   7.314998e+03  1.957531e+03  8.489000e+00       838   1
+        69   3.275565e+03  1.889555e+03  1.360800e+01      1214   1
+        86   2.173632e+03  1.871144e+03  1.875300e+01      1576   1
+       112   3.671547e+03  1.859964e+03  2.397000e+01      1998   1
+       135   1.545000e+02  1.845343e+03  2.898400e+01      2374   1
+       140   2.713915e+02  1.845343e+03  3.028900e+01      2460   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 3.028900e+01
+total solves   : 2460
+best bound     :  1.845343e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 102
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [5e-04, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   1.357449e+03  1.863322e+03  4.209998e-01       246   1
+         9   2.887088e+02  1.383348e+03  1.425000e+00       782   1
+        14   7.777109e+03  1.378669e+03  2.883000e+00      1664   1
+        20   3.357098e+03  1.363091e+03  4.337000e+00      2364   1
+        25   1.023014e+03  1.359215e+03  5.478000e+00      2930   1
+        29   3.303405e+03  1.358528e+03  6.962000e+00      3374   1
+        35   1.299137e+03  1.358230e+03  7.996000e+00      3706   1
+        41   4.412903e+03  1.358074e+03  9.344000e+00      4158   1
+        51   1.063971e+03  1.356369e+03  1.438700e+01      5818   1
+        74   2.792500e+02  1.355419e+03  1.944500e+01      7904   1
+        92   3.355358e+03  1.354941e+03  2.448600e+01      9880   1
+       115   1.406103e+03  1.354688e+03  2.964300e+01     11782   1
+       138   1.807544e+03  1.354310e+03  3.475600e+01     13692   1
+       140   2.944078e+03  1.354314e+03  3.525700e+01     13900   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 3.525700e+01
+total solves   : 13900
+best bound     :  1.354314e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [5e-04, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 3e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   4.996697e+02  1.863020e+03  1.280000e-01        18   1
+         8   1.864663e+03  1.442230e+03  1.197000e+00       146   1
+        17   1.455568e+02  1.430799e+03  2.203000e+00       252   1
+        28   2.002570e+03  1.430041e+03  3.481000e+00       388   1
+        36   3.339306e+02  1.430040e+03  4.513000e+00       498   1
+        41   4.605625e+03  1.425754e+03  5.546000e+00       602   1
+        49   3.483123e+03  1.419893e+03  6.727000e+00       732   1
+        58   7.661670e+02  1.419893e+03  7.960000e+00       850   1
+        66   2.110776e+03  1.418532e+03  9.058000e+00       970   1
+       101   4.332663e+03  1.415282e+03  1.421700e+01      1512   1
+       124   8.720324e+03  1.415284e+03  1.952300e+01      1980   1
+       140   3.843048e+03  1.415252e+03  2.268100e+01      2296   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.268100e+01
+total solves   : 2296
+best bound     :  1.415252e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [5e-04, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 4e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   7.304540e+02  1.849943e+03  1.799998e-01        26   1
+         4   8.348410e+03  1.548050e+03  1.188000e+00       248   1
+        11   1.763570e+03  1.450898e+03  2.229000e+00       368   1
+        19   1.705931e+03  1.444475e+03  3.341000e+00       504   1
+        25   1.781827e+03  1.444287e+03  4.381000e+00       626   1
+        30   6.012500e+02  1.442861e+03  5.416000e+00       744   1
+        41   7.225000e+01  1.442853e+03  6.420000e+00       872   1
+        46   3.960632e+03  1.442853e+03  7.806000e+00      1018   1
+        52   3.166570e+03  1.442853e+03  8.878000e+00      1134   1
+        54   4.350889e+03  1.442853e+03  9.966000e+00      1240   1
+        81   4.240000e+02  1.442853e+03  1.429000e+01      1730   1
+-------------------------------------------------------------------
+status         : bound_stalling
+total time (s) : 1.429000e+01
+total solves   : 1730
+best bound     :  1.442853e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [5e-04, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 6e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   4.135654e+02  1.862346e+03  9.599996e-02        14   1
+         6   6.479587e+02  1.497489e+03  1.147000e+00       112   1
+        14   2.006705e+03  1.465857e+03  2.399000e+00       284   1
+        19   6.682922e+03  1.464174e+03  3.460000e+00       412   1
+        26   1.955830e+03  1.462006e+03  4.745000e+00       550   1
+        30   6.856213e+03  1.462006e+03  5.771000e+00       660   1
+        44   2.636345e+03  1.461955e+03  7.052000e+00       810   1
+        57   8.276035e+02  1.461954e+03  8.113000e+00       950   1
+        94   1.053809e+03  1.461971e+03  1.324100e+01      1528   1
+       123   1.279753e+03  1.461955e+03  1.832800e+01      2022   1
+       140   5.975000e+01  1.461955e+03  2.072500e+01      2286   1
+-------------------------------------------------------------------
+status         : iteration_limit
+total time (s) : 2.072500e+01
+total solves   : 2286
+best bound     :  1.461955e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [5e-04, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 9e+02]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   2.134093e+02  1.854184e+03  4.099989e-02         6   1
+         4   5.680826e+03  1.599195e+03  1.109000e+00       180   1
+        11   1.617296e+03  1.475837e+03  2.128000e+00       306   1
+        17   8.007434e+03  1.474924e+03  3.355000e+00       446   1
+        21   1.072033e+03  1.474829e+03  4.482000e+00       570   1
+        32   1.750050e+03  1.474829e+03  5.491000e+00       694   1
+        44   2.740179e+03  1.474829e+03  6.729000e+00       832   1
+        52   2.430556e+03  1.474829e+03  7.917000e+00       970   1
+        63   4.146905e+03  1.474822e+03  9.360000e+00      1134   1
+        96   3.525453e+03  1.474286e+03  1.439800e+01      1692   1
+       123   6.263220e+02  1.474286e+03  1.942000e+01      2242   1
+       132   3.897513e+03  1.474286e+03  2.142200e+01      2470   1
+-------------------------------------------------------------------
+status         : bound_stalling
+total time (s) : 2.142200e+01
+total solves   : 2470
+best bound     :  1.474286e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
+-------------------------------------------------------------------
+         SDDP.jl (c) Oscar Dowson and contributors, 2017-26
+-------------------------------------------------------------------
+problem
+  nodes           : 17
+  state variables : 8
+  scenarios       : Inf
+  existing cuts   : false
+options
+  solver          : serial mode
+  risk measure    : SDDP.Expectation()
+  sampling scheme : SDDP.InSampleMonteCarlo
+subproblem structure
+  VariableRef                             : [36, 36]
+  AffExpr in MOI.EqualTo{Float64}         : [18, 18]
+  AffExpr in MOI.LessThan{Float64}        : [200, 200]
+  VariableRef in MOI.GreaterThan{Float64} : [27, 27]
+  VariableRef in MOI.LessThan{Float64}    : [1, 1]
+numerical stability report
+  matrix range     [5e-04, 5e+02]
+  objective range  [1e+00, 1e+00]
+  bounds range     [2e+03, 2e+03]
+  rhs range        [5e-01, 1e+03]
+-------------------------------------------------------------------
+ iteration    simulation      bound        time (s)     solves  pid
+-------------------------------------------------------------------
+         1   5.325282e+02  1.849054e+03  1.029999e-01        16   1
+        10   6.935460e+02  1.526530e+03  1.191000e+00       184   1
+        16   1.591684e+03  1.524044e+03  2.331000e+00       328   1
+        26   8.025847e+03  1.523602e+03  3.925000e+00       526   1
+        29   1.110536e+04  1.523602e+03  4.937000e+00       656   1
+        36   5.858657e+02  1.523549e+03  5.995000e+00       780   1
+        44   5.953270e+02  1.523458e+03  7.002000e+00       900   1
+        51   6.964728e+03  1.523458e+03  8.204000e+00      1038   1
+        59   4.633192e+03  1.523458e+03  9.409000e+00      1212   1
+        84   3.126302e+02  1.523458e+03  1.220700e+01      1558   1
+-------------------------------------------------------------------
+status         : bound_stalling
+total time (s) : 1.220700e+01
+total solves   : 1558
+best bound     :  1.523458e+03
+numeric issues : 0
+-------------------------------------------------------------------
+
